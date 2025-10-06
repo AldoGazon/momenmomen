@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momen Momen Penting Kita</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #f6f2ec, #e8dfd5);
+      color: #3a3a3a;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 30px;
+      color: #b9936c;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #7a6e60;
+      font-size: 16px;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 3px;
+      background: #c7b198;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    .container {
+      padding: 20px 30px;
+      position: relative;
+      background-color: inherit;
+      width: 50%;
+    }
+
+    .container.left { left: 0; }
+    .container.right { left: 50%; }
+
+    .content {
+      background: #fffaf4;
+      padding: 22px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      border: 1px solid #e2d5c3;
+      position: relative;
+      transition: transform 0.5s ease, opacity 0.5s ease;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .container.visible .content {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .container::after {
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      right: -9px;
+      background: #b9936c;
+      border: 3px solid #fff;
+      top: 30px;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .container.right::after {
+      left: -9px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      filter: brightness(0.98);
+    }
+
+    h2 {
+      color: #b9936c;
+      font-size: 20px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 15px;
+      color: #5c5246;
+    }
+
+    @media screen and (max-width: 600px) {
+      .timeline::after { left: 20px; }
+      .container {
+        width: 100%;
+        padding-left: 50px;
+        padding-right: 25px;
+      }
+      .container::after { left: 15px; }
+      .container.right { left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Momen Aku & Dedek 🤍</h1>
+    <p>13 cerita kecil yang selalu aku simpan di hati, tentang kita.</p>
+  </header>
+
+  <div class="timeline">
+
+    <div class="container left">
+      <div class="content">
+        <img src="foto1.jpg.jpg" alt="Momen 1">
+        <h2>Fotbar Pertama Kita</h2>
+        <p>Hari itu aku nggak nyangka bakal ketemu seseorang seistimewa kamu. Dari suatu yang kecil, jadi sesuatu yang besar buat aku.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <img src="foto2.jpg.jpg" alt="Momen 2">
+        <h2>Kamu Nonton Aku Main Basket</h2>
+        <p>Aku ga nyangka dan aku kaget kamu sempetin buat nontonin aku tanding basket.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <img src="foto3.jpg.jpg" alt="Momen 3">
+        <h2>Ultah Kamu</h2>
+        <p>Deg-degan karena ini kali pertama aku kerumah kamu dan ketemu ortu kamu, tapi ini juga gerbang perjalanan kita</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <img src="foto4.jpg.jpg" alt="Momen 4">
+        <h2>Kita Ke Paud</h2>
+        <p>Project luar kampus pertama kita selama jadi mahasiswa.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <img src="Di Jakbar.jpg" alt="Momen 5">
+        <h2>Petama Kali Aku Kumpul Bareng Keluarga Kamu</h2>
+        <p>Jujur happy banget aku bisa di kenalin ke keluarga besar kamu hahaha.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <img src="foto6.jpg.jpg" alt="Momen 6">
+        <h2>Foto Kesukaan aku</h2>
+        <p>Kamu kiss akuu AWWWWWWW.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <img src="foto7.jpg.jpg" alt="Momen 7">
+        <h2>Kita ke Coffee J</h2>
+        <p>Ini pertama kali kita olahraga bareng.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <img src="foto8.jpg.jpg" alt="Momen 8">
+        <h2>Kita Photoboth</h2>
+        <p>Abis kita berantem panjang kita baikan mam sushi sama photobooth.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <img src="foto9.jpg.jpg" alt="Momen 9">
+        <h2>Lebaran Di Rumah Kamu</h2>
+        <p>Pertama kali dalam hidup aku lebaran ke rumah pacar wkwkwk.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <img src="foto10.jpg.jpg" alt="Momen 10">
+        <h2>Kita DI Ponorogo</h2>
+        <p>Pertama kali aku main ke Ponorogo dan ketemu sama sepupu kamu.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <img src="foto11.jpg.jpg" alt="Momen 11">
+        <h2>Table Manners</h2>
+        <p>Kita simulasi fine dining buat masa depan nanti wkwkwkwk.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <img src="foto12.jpt.jpg" alt="Momen 12">
+        <h2>Play Topia Date</h2>
+        <p>Akhirnya setelah sekian lama akhir nya bisa ajak kamu kesini, yaa kerna baru ada juga sih di palembang.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <img src="SUSHI DATE.jpeg" alt="Momen 13">
+        <h2>Sushi Date</h2>
+        <p>Berkat kamu aku jadi suka sushiiii wkwkwk.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const containers = document.querySelectorAll('.container');
+    function showVisible() {
+      containers.forEach(container => {
+        const rect = container.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          container.classList.add('visible');
+        }
+      });
+    }
+    window.addEventListener('scroll', showVisible);
+    window.addEventListener('load', showVisible);
+  </script>
+
+
+
+</body>
+</html>
